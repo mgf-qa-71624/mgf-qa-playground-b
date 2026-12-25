@@ -1,8 +1,8 @@
 pull_request_rules:
-  - name: qa-bot-account-pending-invite
+  - name: qa-bot-account-write-invite
     conditions:
-      - base = main
+      - head = qa-write-pending-pr
     actions:
       comment:
-        message: QA_PENDING_INVITE_BOT_CANARY_71624_7c1e
+        message: QA_WRITE_INVITE_BOT_CANARY_71624_3d9b
         bot_account: mgf-qa-71624
