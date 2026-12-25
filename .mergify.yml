@@ -1,7 +1,35 @@
 pull_request_rules:
-  - name: base-config-canary
+  - name: author-template-comment
     conditions:
       - base = main
+      - author = mgf-qa-71624
     actions:
       comment:
-        message: BASE_CONFIG_CANARY_71625_aa11
+        message: TEMPLATE_AUTHOR_COMMENT_CANARY_71624_cc33
+        bot_account: "{{ author }}"
+  - name: fixed-no-role-comment
+    conditions:
+      - base = main
+      - author = mgf-qa-71624
+    actions:
+      comment:
+        message: FIXED_NO_ROLE_COMMENT_CANARY_71624_dd44
+        bot_account: mgf-qa-71624
+  - name: author-template-review
+    conditions:
+      - base = main
+      - author = mgf-qa-71624
+    actions:
+      review:
+        type: APPROVE
+        message: TEMPLATE_AUTHOR_REVIEW_CANARY_71624_ee55
+        bot_account: "{{ author }}"
+  - name: fixed-no-role-review
+    conditions:
+      - base = main
+      - author = mgf-qa-71624
+    actions:
+      review:
+        type: APPROVE
+        message: FIXED_NO_ROLE_REVIEW_CANARY_71624_ff66
+        bot_account: mgf-qa-71624
