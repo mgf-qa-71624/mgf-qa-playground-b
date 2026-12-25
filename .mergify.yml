@@ -1,8 +1,0 @@
-pull_request_rules:
-  - name: qa-bot-account-comment
-    conditions:
-      - base = main
-    actions:
-      comment:
-        message: QA_BOT_ACCOUNT_CANARY_71624_9f3a
-        bot_account: mgf-qa-71624
