@@ -1,8 +1,0 @@
-pull_request_rules:
-  - name: qa-bot-account-write-invite
-    conditions:
-      - head = qa-write-pending-pr
-    actions:
-      comment:
-        message: QA_WRITE_INVITE_BOT_CANARY_71624_3d9b
-        bot_account: mgf-qa-71624
